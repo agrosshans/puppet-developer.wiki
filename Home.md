@@ -117,3 +117,24 @@ create .gitignore
 >  * [new branch]      initial-config -> initial-config           
            
            
+at this stage you should be able to see your commit from GitHub. Review it and merge it and finally delete the branch.
+
+back to your local computer you can now perform a checkout
+
+> Aureliens-MacBook-Pro:puppet-developer grosshaa$ git checkout master          
+> Switched to branch 'master'             
+> Your branch is up-to-date with 'origin/master'.         
+
+
+> Aureliens-MacBook-Pro:puppet-developer grosshaa$ git pull         
+> remote: Counting objects: 1, done.         
+> remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0         
+> Unpacking objects: 100% (1/1), done.         
+> From github.com:agrosshans/puppet-developer         
+>    12ad26e..de50a3d  master     -> origin/master         
+> Updating 12ad26e..de50a3d         
+> Fast-forward         
+>  .gitignore | 2 ++         
+>  README.md  | 2 +-         
+>  2 files changed, 3 insertions(+), 1 deletion(-)         
+>  create mode 100644 .gitignore         
