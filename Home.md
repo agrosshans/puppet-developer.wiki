@@ -1,6 +1,8 @@
 Welcome to the puppet-developer wiki!
 
 
+first go in GitHub and Create a new repository called "puppet-developer"
+
 
 > Aureliens-MacBook-Pro:~ grosshaa$ pwd           
 > /Users/grosshaa           
